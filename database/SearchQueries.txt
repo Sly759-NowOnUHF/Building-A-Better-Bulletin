@@ -1,0 +1,9 @@
+Sort By Selected Department: select * from courses where DeptID = (desired department ID) order by courseID;
+
+Sort By Name: select * from courses order by courseName;
+
+Sort By Departments (Alphabetical): select * from courses order by deptID, courseID;
+
+Sort By Description (Alphabetical): select * from courses order by description;
+
+Sort By Course Attribute: 

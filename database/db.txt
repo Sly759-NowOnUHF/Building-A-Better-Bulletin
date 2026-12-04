@@ -2,7 +2,6 @@ drop table if exists Courses;
 drop table if exists StaffDepartment;
 drop table if exists DepartmentHead;
 drop table if exists Satisfies;
-drop table if exists Teaches;
 drop table if exists PreReqs;
 drop table if exists Department;
 drop table if exists Staff;
