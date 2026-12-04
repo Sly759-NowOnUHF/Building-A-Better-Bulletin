@@ -63,29 +63,6 @@ create table Courses(
     ON DELETE CASCADE
 );
 
-create table Teaches(
-    deptID TEXT,
-    staffID INTEGER,
-    courseID INTEGER,
-
-    PRIMARY KEY(staffID, courseID, deptID)
-
-    FOREIGN KEY(deptID)
-    REFERENCES Department(deptID)
-    ON UPDATE CASCADE
-    ON DELETE CASCADE
-
-    FOREIGN KEY(staffID)
-    REFERENCES Staff(staffID)
-    ON UPDATE CASCADE
-    ON DELETE CASCADE
-
-    FOREIGN KEY(courseID)
-    REFERENCES Courses(courseID)
-    ON UPDATE CASCADE
-    ON DELETE CASCADE
-);
-
 create table PreReqs(
     deptID TEXT,
     courseID INTEGER,
