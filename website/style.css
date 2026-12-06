@@ -42,6 +42,7 @@ header{
   padding: 0.5rem;
 }
 
+<<<<<<< HEAD
 .list {
   overflow: auto;
   /* height: 100%; */
@@ -58,3 +59,6 @@ ul.pagination li {
   background-color: #bdbdbd;
   padding: 0.5rem;
 }
+=======
+
+>>>>>>> 2e694f7f5cdd0bb0f81f29171f7902743e5fccf6

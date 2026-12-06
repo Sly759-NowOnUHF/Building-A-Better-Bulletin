@@ -52,7 +52,7 @@ create table Courses(
     courseID INTEGER,
     courseName TEXT,
     deptID TEXT,
-    credits INTEGER check(credits <= 1 and credits >= 0),
+    credits INTEGER check(credits >= 0),
     description TEXT,
 
     PRIMARY KEY(courseID, deptID)
