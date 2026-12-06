@@ -1,31 +1,60 @@
+body{
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  position: fixed;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  align-content: flex-start;
+}
+
 header{
   color:#ffffff;
   text-align:center;
   background-color:#660000;
   padding-top:1rem;
   padding-bottom:0.1rem;
-  margin-top:-2rem;
-  margin-left:-2rem;
-  margin-right:-2rem;
   height:5rem;
   z-index:1;
+  width: 100%;
 }
+
 .sidebar{
+  align-self: stretch;
   height:100%;
-  width:15rem;
-  position:fixed;
+  width:25%;
   z-index:2;
-  top:4.6rem;
-  left:0;
   overflow-x:hidden;
   padding-top:0rem;
   background-color:#999999;
+  padding: 0.5rem;
 }
+
 .sidebar a{
   padding:1rem;
   display:block;
 }
+
 .main{
-  padding-left:15rem;
-  padding-bottom:10rem;
+  height: 100%;
+  flex-grow: 1;
+  padding: 0.5rem;
+}
+
+.list {
+  overflow: auto;
+  /* height: 100%; */
+}
+
+ul.pagination {
+  justify-content: center;
+  position: fixed;
+  bottom: 0;
+}
+
+ul.pagination li {
+  display: inline-block;
+  background-color: #bdbdbd;
+  padding: 0.5rem;
 }
