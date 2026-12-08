@@ -1,23 +1,24 @@
+* {
+  box-sizing: border-box;
+}
+
 body{
   margin: 0;
   display: flex;
   flex-wrap: wrap;
-  position: fixed;
-  height: 100%;
-  width: 100%;
-  overflow: hidden;
   align-content: flex-start;
 }
 
-header{
+.header{
   color:#ffffff;
   text-align:center;
   background-color:#660000;
-  padding-top:1rem;
-  padding-bottom:0.1rem;
+  padding:1rem, 0;
   height:5rem;
-  z-index:1;
   width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 100;
 }
 
 .sidebar{
@@ -29,6 +30,8 @@ header{
   padding-top:0rem;
   background-color:#999999;
   padding: 0.5rem;
+  position: sticky;
+  top: 5rem;
 }
 
 .sidebar a{
@@ -40,12 +43,12 @@ header{
   height: 100%;
   flex-grow: 1;
   padding: 0.5rem;
+  width: 75%;
 }
 
-<<<<<<< HEAD
 .list {
   overflow: auto;
-  /* height: 100%; */
+  height: inherit;
 }
 
 ul.pagination {
@@ -59,6 +62,13 @@ ul.pagination li {
   background-color: #bdbdbd;
   padding: 0.5rem;
 }
-=======
 
->>>>>>> 2e694f7f5cdd0bb0f81f29171f7902743e5fccf6
+.course {
+  border: 2px solid black;
+  margin-bottom: 5px;
+  padding: 5px;
+}
+
+select {
+  max-width: 100%;
+}
