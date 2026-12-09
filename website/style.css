@@ -72,9 +72,3 @@ ul.pagination li {
 select {
   max-width: 100%;
 }
-
-img {
-  float:left;
-  height:5rem;
-  padding-left:1em;
-}
