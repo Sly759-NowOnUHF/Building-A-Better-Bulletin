@@ -23,7 +23,7 @@ $depts = $db->query("select * from Department order by deptID")
   </head>
   <body>
     <div class="header">
-      <img src="pugetsoundLogoWideMaroon.png" style=float:left;height:5rem;padding-left:1em;>
+      <a href="pugetsound.edu"><img src="pugetsoundLogoWideMaroon.png" style=float:left;height:5rem;padding-left:1em;></a>
       <h1>Course Bulletin</h1>
     </div>
     <div class="sidebar">
