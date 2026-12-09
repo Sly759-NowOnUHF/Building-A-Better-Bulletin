@@ -4,14 +4,14 @@
 // connect to bulletin database file
 $db = new SQLite3('bulletin.db');
 $search = $_GET['search'] ?? '';
-$dept = $_GET['dept'] ?? '';
+$dept = $_GET['dept'] ?? "";
 $where = '';
 
-if($search !== '') {
-  $where = "where courseID like '%$search%' or courseName like '%$search%' or deptID like '%$search%' or description like '%$search%";
+if($search !== "") {
+  $where = "where courseID like '%$search%' or courseName like '%$search%' or deptID like '%$search%' or description like '%$search%'";
 } 
 
-$result = $db->query("select * from Courses $where order by deptID, courseID'");
+$result = $db->query("select * from Courses $where order by deptID, courseID");
 
 $depts = $db->query("select * from Department order by deptID")
 ?>
@@ -19,6 +19,7 @@ $depts = $db->query("select * from Department order by deptID")
 <!DOCTYPE html>
 <html>
   <head>
+    <title>Course Bulletin</title>
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
