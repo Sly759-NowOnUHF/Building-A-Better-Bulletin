@@ -24,7 +24,7 @@ $depts = $db->query("select * from Department order by deptID")
   </head>
   <body>
     <div class="header">
-      <a href="pugetsound.edu"><img src="pugetsoundLogoWideMaroon.png" style=float:left;height:5rem;padding-left:1em;></a>
+      <a href="https://pugetsound.edu"><img src="pugetsoundLogoWideMaroon.png"></a>
       <h1>Course Bulletin</h1>
     </div>
     <div class="sidebar">
